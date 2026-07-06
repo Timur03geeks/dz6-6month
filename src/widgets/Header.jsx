@@ -10,9 +10,6 @@ const Header = () => {
         <NavLink className="text-white hover:underline" to="/products">
           Products
         </NavLink>
-        <NavLink className="text-white hover:underline" to="/cart">
-          Cart
-        </NavLink>
       </nav>
     </header>
   );

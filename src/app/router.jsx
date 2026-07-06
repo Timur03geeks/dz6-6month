@@ -1,12 +1,11 @@
 import { createBrowserRouter } from "react-router-dom";
-import App from "../App";
+import App from "./App";
 import HomePage from "../pages/HomePage";
 import ProductsPage from "../pages/ProductsPage";
 import ProductsDetailPage from "../pages/ProductsDetailPage";
 import NotFoundPage from "../pages/NotFoundPage";
-import CartPage from "../pages/CartPage";
-
-import { getProducts, getProduct } from "../api/productsApi";
+import CreateProductPage from "../pages/CreateProductPage";
+import EditProductPage from "../pages/EditProductPage";
 
 export const router = createBrowserRouter([
   {
@@ -20,16 +19,18 @@ export const router = createBrowserRouter([
       {
         path: "products",
         element: <ProductsPage />,
-        loader: getProducts,
       },
       {
         path: "products/:id",
         element: <ProductsDetailPage />,
-        loader: ({ params }) => getProduct(params.id),
       },
       {
-        path: "cart",
-        element: <CartPage />
+        path: "products/create",
+        element: <CreateProductPage />,
+      },
+      {
+        path: "products/edit/:id",
+        element: <EditProductPage />,
       },
       {
         path: "*",

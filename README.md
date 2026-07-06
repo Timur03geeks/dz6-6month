@@ -14,3 +14,42 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+
+# Product Admin Panel
+## Stack
+
+- React
+- React Router
+- Zustand
+- Axios
+- Ant Design
+- Tailwind CSS
+
+## Architecture
+
+app - application entry point
+
+pages - application pages
+
+widgets - large UI blocks
+
+entities - business entities
+
+shared/api - API requests
+
+shared/store - Zustand store
+
+shared/components - reusable components
+
+## Features
+
+- View products
+- View product details
+- Create product
+- Edit product
+- Delete product
+- Upload image
+- Categories
+- Loading
+- Error handling
