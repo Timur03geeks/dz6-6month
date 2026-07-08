@@ -6,6 +6,8 @@ import ProductsDetailPage from "../pages/ProductsDetailPage";
 import NotFoundPage from "../pages/NotFoundPage";
 import CreateProductPage from "../pages/CreateProductPage";
 import EditProductPage from "../pages/EditProductPage";
+import PostsPage from "../pages/PostsPage";
+import PostDetailPage from "../pages/PostDetailPage";
 
 export const router = createBrowserRouter([
   {
@@ -31,6 +33,14 @@ export const router = createBrowserRouter([
       {
         path: "products/edit/:id",
         element: <EditProductPage />,
+      },
+      {
+        path: "posts",
+        element: <PostsPage />,
+      },
+      {
+        path: "posts/:id",
+        element: <PostDetailPage />,
       },
       {
         path: "*",

@@ -36,8 +36,7 @@ export const uploadImage = async (file) => {
   formData.append("file", file);
 
   const { data } = await axios.post(
-    "https://api.escuelajs.co/api/v1/files/upload",
-    formData,
+    "https://api.escuelajs.co/api/v1/files/upload", formData,
     {
       headers: {
         "Content-Type": "multipart/form-data",
@@ -46,4 +45,4 @@ export const uploadImage = async (file) => {
   );
 
   return data.location;
-};
+}
