@@ -8,6 +8,7 @@ import CreateProductPage from "../pages/CreateProductPage";
 import EditProductPage from "../pages/EditProductPage";
 import PostsPage from "../pages/PostsPage";
 import PostDetailPage from "../pages/PostDetailPage";
+import RecipesPage from "../pages/RecipesPage";
 
 export const router = createBrowserRouter([
   {
@@ -41,6 +42,10 @@ export const router = createBrowserRouter([
       {
         path: "posts/:id",
         element: <PostDetailPage />,
+      },
+      {
+        path: "recipes",
+        element: <RecipesPage />,
       },
       {
         path: "*",
