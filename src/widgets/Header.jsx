@@ -16,6 +16,9 @@ const Header = () => {
         <NavLink className="text-white hover:underline" to="/recipes">
           Recipes
         </NavLink>
+        <NavLink className="text-white hover:underline" to="/profile">
+          Login Profile
+        </NavLink>
       </nav>
     </header>
   );

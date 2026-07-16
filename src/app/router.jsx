@@ -1,4 +1,5 @@
 import { createBrowserRouter } from "react-router-dom";
+import { Provider } from "../shared/components/Provider";
 import App from "./App";
 import HomePage from "../pages/HomePage";
 import ProductsPage from "../pages/ProductsPage";
@@ -9,6 +10,8 @@ import EditProductPage from "../pages/EditProductPage";
 import PostsPage from "../pages/PostsPage";
 import PostDetailPage from "../pages/PostDetailPage";
 import RecipesPage from "../pages/RecipesPage";
+import LoginPage from "../pages/LoginPage";
+import ProfilePage from "../pages/ProfilePage";
 
 export const router = createBrowserRouter([
   {
@@ -51,6 +54,19 @@ export const router = createBrowserRouter([
         path: "*",
         element: <NotFoundPage />,
       },
+      {
+        path: "login",
+        element: <LoginPage />,
+      },
+      {
+        element: <Provider />,
+        children: [
+          {
+            path: "profile",
+            element: <ProfilePage />,
+          },
+        ]
+      }
     ],
   },
 ]);
